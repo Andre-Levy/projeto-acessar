@@ -1,9 +1,9 @@
 @charset "UTF-8";
 
 /* Paleta de cores
-    Azul escuro: #012348
-    Azul muito escuro: #001627
-    Azul claro: #589FD5
+    Roxo: #77679A
+    Rosado: #CFA7B8
+    Carmin: #4D3337
  */
 
  * {
@@ -14,7 +14,7 @@
  }
 
  body, html {
-    background-color:   #001627;
+    background-color:   #77679A;
     height: 100vh;
     width: 100vw;
  }
@@ -42,7 +42,7 @@
 
  section#login > div#imagem {
     display: block;
-    background: #589FD5 url(../imagens/relaxing.jpeg);
+    background: #589FD5 url(../imagens/asthetic.jpeg);
     background-size: cover;
     background-position: center center;
     height: 200px;
